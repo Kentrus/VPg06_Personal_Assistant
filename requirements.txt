@@ -1,0 +1,6 @@
+haystack-ai
+pinecone
+openai
+python-dotenv
+maxapi
+requests
